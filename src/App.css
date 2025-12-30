@@ -1,0 +1,11 @@
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
+    
+}
+.group-container {
+    animation: spin 8s infinite linear;
+}
+.group-container:hover {
+  animation-play-state: paused;
+}

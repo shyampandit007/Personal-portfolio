@@ -9,15 +9,15 @@ function Work() {
     <div className='max-w-7xl mx-auto py-15  px-4 md:px-0' id='work' >
       <div className='flex flex-col items-center justify-center mb-10'>
         <div className='flex justify-center mb-10 flex-col items-center'>
-          <button className='bg-gray-200 shadow-sm shadow-neutral-300 dark:text-white px-6 text-sm py-1 text-gray-600 font-medium rounded-3xl'>Work</button>
+          <button className='bg-gray-200 dark:bg-gray-600 shadow-sm shadow-neutral-300 dark:shadow-neutral-600 dark:text-white px-10 text-sm py-2 text-gray-600 font-medium rounded-3xl mb-1'>Work</button>
           <p className='text-lg py-3 text-gray-600 text-center dark:text-white'>Some of the noteworthy projects I have built:</p>
         </div>
 
       </div>
 
       <div className='grid grid-cols-1 dark:bg-gray-800 md:grid-cols-2 gap-10 shadow-md rounded-lg mb-10 py-10 px-0 md:px-6'>
-        <div>
-          <img  src={glorifire} className="w-full h-auto" alt="Glorifire" />
+        <div className='overflow-hidden'>
+          <img  src={glorifire} className="w-full h-auto object-cover transform hover:scale-110 transition duration-500" alt="Glorifire" />
         </div>
         <div className='p-4 md:p-0'>
 
@@ -47,8 +47,8 @@ function Work() {
         </div>
       </div>
       <div className='grid grid-cols-1  dark:bg-gray-800 md:grid-cols-2 gap-10 shadow-md rounded-lg mb-10 py-10 px-0 md:px-6'>
-        <div className='order-2'>
-          <img src={stackholder} className="w-full h-auto" alt="stackholder" />
+        <div className='order-2 overflow-hidden'>
+          <img src={stackholder} className="w-full h-auto object-cover transform hover:scale-110 transition duration-500" alt="stackholder" />
         </div>
         <div className='order-1 p-4 md:p-0'>
 
@@ -79,8 +79,8 @@ function Work() {
         </div>
       </div>
       <div className='grid grid-cols-1  dark:bg-gray-800 md:grid-cols-2 gap-10 shadow-md rounded-lg mb-10 py-10 px-0 md:px-6'>
-        <div>
-          <img src={mypat} className="w-full h-auto" alt="myPAT" />
+        <div className='overflow-hidden'>
+          <img src={mypat} className="w-full h-auto object-cover transform hover:scale-110 transition duration-500" alt="myPAT" />
         </div>
         <div className='p-4 md:p-0'>
 
