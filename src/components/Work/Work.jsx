@@ -7,19 +7,19 @@ import mypat from '../../assets/img/mypat.png'
 function Work() {
   return (
     <div className='max-w-7xl mx-auto py-15  px-4 md:px-0' id='work' >
-      <div className='flex flex-col items-center justify-center mb-10'>
-        <div className='flex justify-center mb-10 flex-col items-center'>
-          <button className='bg-gray-200 dark:bg-gray-600 shadow-sm shadow-neutral-300 dark:shadow-neutral-600 dark:text-white px-10 text-sm py-2 text-gray-600 font-medium rounded-3xl mb-1'>Work</button>
+      <div className='flex flex-col items-center justify-center'>
+        <div className='flex justify-center md:mb-10 flex-col items-center'>
+          <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[7px]'>Work</p>
           <p className='text-lg py-3 text-gray-600 text-center dark:text-white'>Some of the noteworthy projects I have built:</p>
         </div>
 
       </div>
 
-      <div className='grid grid-cols-1 dark:bg-gray-800 md:grid-cols-2 gap-10 shadow-md rounded-lg mb-10 py-10 px-0 md:px-6'>
+      <div className='grid grid-cols-1 md:grid-cols-2 gap-10 mb-15'>
         <div className='overflow-hidden'>
-          <img  src={glorifire} className="w-full h-auto object-cover transform hover:scale-110 transition duration-500" alt="Glorifire" />
+          <img src={glorifire} className="w-full h-auto object-cover transform hover:scale-110 transition duration-500" alt="Glorifire" />
         </div>
-        <div className='p-4 md:p-0'>
+        <div>
 
           <h3 className='text-2xl mb-3 font-bold text-gray-900 dark:text-white'>Glorifire — Online Learning & Assessment Platform</h3>
           <p className='mb-4 text-gray-600 dark:text-white text-base'>
@@ -46,11 +46,11 @@ function Work() {
           </button>
         </div>
       </div>
-      <div className='grid grid-cols-1  dark:bg-gray-800 md:grid-cols-2 gap-10 shadow-md rounded-lg mb-10 py-10 px-0 md:px-6'>
-        <div className='order-2 overflow-hidden'>
+      <div className='grid grid-cols-1  md:grid-cols-2 gap-10  mb-15 '>
+        <div className='md:order-2 order-1 overflow-hidden'>
           <img src={stackholder} className="w-full h-auto object-cover transform hover:scale-110 transition duration-500" alt="stackholder" />
         </div>
-        <div className='order-1 p-4 md:p-0'>
+        <div className='order-1'>
 
           <h3 className='text-2xl mb-3 font-bold text-gray-900 dark:text-white'>Glorifire Stakeholder – Teacher Dashboard</h3>
           <p className='mb-4 text-gray-600 text-base dark:text-white'>
@@ -78,11 +78,11 @@ function Work() {
           </button>
         </div>
       </div>
-      <div className='grid grid-cols-1  dark:bg-gray-800 md:grid-cols-2 gap-10 shadow-md rounded-lg mb-10 py-10 px-0 md:px-6'>
+      <div className='grid grid-cols-1  md:grid-cols-2 gap-10 mb-15'>
         <div className='overflow-hidden'>
           <img src={mypat} className="w-full h-auto object-cover transform hover:scale-110 transition duration-500" alt="myPAT" />
         </div>
-        <div className='p-4 md:p-0'>
+        <div>
 
           <h3 className='text-2xl mb-3 font-bold text-gray-900 dark:text-white'>myPAT – Online Learning Platform</h3>
           <p className='mb-4 text-gray-600 text-base dark:text-white'>

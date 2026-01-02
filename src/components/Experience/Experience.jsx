@@ -6,7 +6,7 @@ function Experience() {
       <div className='container mx-auto  px-4 md:px-0'>
         <div className="flex flex-col items-center text-center gap-3 mb-10">
           <div className='flex justify-center flex-col items-center'>
-            <button className='bg-gray-200  dark:bg-gray-600 shadow-sm shadow-neutral-300 dark:shadow-neutral-600  px-6 text-sm py-2 text-gray-600 dark:text-white font-medium rounded-3xl mb-3'>Experience</button>
+            <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[7px]'>Experience</p>
             <p className='text-lg  text-gray-600 text-center dark:text-white'>Here is a quick summary of my most recent experiences:</p>
           </div>
         </div>

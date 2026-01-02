@@ -1,8 +1,10 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { useState } from "react";
 import { Link, Element } from "react-scroll";
 import DarkModeToggle from '../../DarkModeToggle';
 import resume from '../../assets/img/shyam_pandit_2026.pdf'
+import lightLogo from '../../assets/img/SP-LOGO.png'
+import darkLogo from '../../assets/img/SP-LOGO-2.png'
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -20,7 +22,18 @@ function Navbar() {
     <div className='w-full py-5 dark:bg-primary-dark'>
       <div className='max-w-7xl mx-auto flex justify-between md:p-0 px-3.75'>
 
-        <div className='text-shadow-cyan-600 font-bold text-3xl md:text-4xl text-gray-800 dark:text-white '> {'<SP/>'} </div>
+        <div class="font-mono text-3xl font-semibold text-gray-900 dark:text-white">
+          <img
+            src={lightLogo}
+            alt="Shyam Pandit"
+            className="w-[200px] block dark:hidden"
+          />
+          <img
+            src={darkLogo}
+            alt="Shyam Pandit"
+            className="w-[200px] hidden dark:block"
+          />
+        </div>
         <nav
           className={`flex gap-5 md:block md:w-auto w-[100%] h-screen 
         md:h-auto fixed top-0 md:p-0 p-5 md:bg-transparent bg-gray-900 
@@ -29,28 +42,28 @@ function Navbar() {
         >
           <ul className='md:flex flex-col md:flex-row gap-4 justify-end items-center'>
             <li className='pb-4 md:pb-0'>
-              <Link className=' text-gray-200 md:text-gray-800  text-xl md:text-md dark:text-white cursor-pointer transition-all duration-500
+              <Link className=' text-gray-200 md:text-gray-800  text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
          hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500
          hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="about" smooth={true} duration={500}>
                 About
               </Link>
             </li>
             <li className='pb-4 md:pb-0'>
-              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-md dark:text-white cursor-pointer transition-all duration-500
+              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
          hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500
          hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="work" smooth={true} duration={500}>
                 Work
               </Link>
             </li>
             <li className='pb-4 md:pb-0'>
-              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-md dark:text-white cursor-pointer transition-all duration-500
+              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
          hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500
          hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="testimonials" smooth={true} duration={500}>
                 Testimonials
               </Link>
             </li>
             <li className='pb-4 md:pb-0'>
-              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-md dark:text-white cursor-pointer transition-all duration-500
+              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
          hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500
          hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="contact" smooth={true} duration={500}>
                 Contact
@@ -61,10 +74,11 @@ function Navbar() {
               <DarkModeToggle />
             </li>
             <li>
-              <button onClick={downloadCV} class="px-6 py-2 rounded-md text-white bg-gradient-to-r from-pink-500 to-purple-500
-shadow-lg hover:shadow-pink-500/50 transition-shadow duration-300 cursor-pointer">
-                Download CV
+              <button onClick={downloadCV} class="px-6 py-2 rounded-md text-white bg-gradient-to-r from-[#008bff] to-indigo-600
+         hover:from-indigo-600 hover:to-[#008bff] cursor-pointer">
+                Hire Me
               </button>
+
 
             </li>
 
