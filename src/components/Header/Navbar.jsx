@@ -28,10 +28,8 @@ function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-
-
   return (
-    <div className={`fixed top-0 left-0 py-3 md:py-5 w-full z-50 transition-all duration-300
+    <div className={`fixed top-0 left-0 py-3 md:py-4 w-full z-50 transition-all duration-300
         ${scrolled
         ? "bg-white dark:bg-gray-900 shadow-md"
         : "bg-transparent"}

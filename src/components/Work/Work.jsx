@@ -43,7 +43,7 @@ function Work() {
           </div>
         <div className='mt-7'>
              <a
-            href="https://mypat.in/" target='_blank'
+            href="https://glorifire.com/" target='_blank'
             className="px-5 py-2 rounded-md  text-white
             bg-gradient-to-r from-[#008bff] to-indigo-600
             hover:opacity-90 transition"
@@ -82,7 +82,7 @@ function Work() {
           </div>
           <div className='mt-7'>
              <a
-            href="https://mypat.in/" target='_blank'
+            href="https://stakeholder.glorifire.com/" target='_blank'
             className="px-5 py-2 rounded-md  text-white
             bg-gradient-to-r from-[#008bff] to-indigo-600
             hover:opacity-90 transition"
@@ -123,7 +123,7 @@ function Work() {
        <div className='mt-7'>
              <a
             href="https://mypat.in/" target='_blank'
-            className="px-5 py-2 rounded-md  text-white
+            className="px-5 py-2 rounded-sm  text-white
             bg-gradient-to-r from-[#008bff] to-indigo-600
             hover:opacity-90 transition"
           >

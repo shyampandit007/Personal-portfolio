@@ -16,7 +16,6 @@ function Hero() {
             Strong experience collaborating with designers and backend teams in Agile environments.
           </p>
           <p className='text-gray-600 dark:text-white mb-3'><i className="fa-solid fa-location-dot"></i> Delhi, India</p>
-          <p className='text-gray-600 dark:text-white'><i className="fa-solid fa-circle-dot"></i> Available for new projects</p>
           <ul className='flex gap-5 mt-5 text-gray-800 dark:text-white  text-xl'>
             <li><a href='https://www.linkedin.com/in/shyam-pandit-7ab458b9/' target='_blank'><i className="fa-brands fa-linkedin-in"></i></a></li>
             <li><a href='https://github.com/shyampandit007' target='_blank'><i class="fa-brands fa-github"></i></a></li>
