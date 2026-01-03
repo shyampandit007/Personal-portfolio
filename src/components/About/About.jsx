@@ -3,7 +3,7 @@ import shyampandit from '../../assets/img/larg-img.jpg'
 
 function About() {
   return (
-    <div className='py-15 bg-gray-100  dark:bg-gray-900' id='about' >
+    <div className='py-15 bg-gray-100  dark:bg-gray-900 ' id='about' >
       <div className='max-w-7xl mx-auto py-6 px-4 md:px-0'>
         <div className='grid grid-cols-1 md:grid-cols-[30%_auto] md:gap-50'>
           <div className='md:relative'>
@@ -11,7 +11,7 @@ function About() {
             <div className='w-[100%] md:h-[435px] md:bg-gray-200  dark:bg-gray-800   md:absolute top: 0 md:top-6 md:right-6 right-0 z-[0]'></div>
           </div>
           <div className='md:mt-0 mt-4'>
-            <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[7px]'>About Me</p>
+            <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[5px]'>About Me</p>
             <h3 className='font-bold text-2xl pb-5 text-gray-800 dark:text-white'>Curious about me? Here you have it:</h3>
             <p className='pb-5 text-gray-800 dark:text-white'>
               Hi, I’m Shyam Pandit, a Senior UI Developer with over 10 years of experience specializing in building modern, responsive, and pixel-perfect user interfaces.

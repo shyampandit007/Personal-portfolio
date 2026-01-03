@@ -6,10 +6,10 @@ import stackholder from '../../assets/img/stackholder.png'
 import mypat from '../../assets/img/mypat.png'
 function Work() {
   return (
-    <div className='max-w-7xl mx-auto py-15  px-4 md:px-0' id='work' >
+    <div className='max-w-7xl mx-auto py-15  px-4 md:px-0 ' id='work' >
       <div className='flex flex-col items-center justify-center'>
         <div className='flex justify-center md:mb-10 flex-col items-center'>
-          <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[7px]'>Work</p>
+          <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[5px]'>Work</p>
           <p className='text-lg py-3 text-gray-600 text-center dark:text-white'>Some of the noteworthy projects I have built:</p>
         </div>
 
@@ -41,9 +41,16 @@ function Work() {
             <button className='bg-gray-200 shadow-sm shadow-neutral-300  px-4 text-sm py-1 text-gray-600 font-medium rounded-3xl'>SCSS</button>
 
           </div>
-          <button className='mt-5'>
-            <a href='https://glorifire.com/' target='_blank'> <i className="fa-solid fa-arrow-up-right-from-square  text-gray-600 "></i></a>
-          </button>
+        <div className='mt-7'>
+             <a
+            href="https://mypat.in/" target='_blank'
+            className="px-5 py-2 rounded-md  text-white
+            bg-gradient-to-r from-[#008bff] to-indigo-600
+            hover:opacity-90 transition"
+          >
+            Live Demo
+          </a>
+        </div>
         </div>
       </div>
       <div className='grid grid-cols-1  md:grid-cols-2 gap-10  mb-15 '>
@@ -73,9 +80,16 @@ function Work() {
             <button className='bg-gray-200 shadow-sm shadow-neutral-300  px-4 text-sm py-1 text-gray-600 font-medium rounded-3xl'>SCSS</button>
 
           </div>
-          <button className='mt-5'>
-            <i className="fa-solid fa-arrow-up-right-from-square  text-gray-600 "></i>
-          </button>
+          <div className='mt-7'>
+             <a
+            href="https://mypat.in/" target='_blank'
+            className="px-5 py-2 rounded-md  text-white
+            bg-gradient-to-r from-[#008bff] to-indigo-600
+            hover:opacity-90 transition"
+          >
+            Live Demo
+          </a>
+        </div>
         </div>
       </div>
       <div className='grid grid-cols-1  md:grid-cols-2 gap-10 mb-15'>
@@ -106,9 +120,17 @@ function Work() {
             <button className='bg-gray-200 shadow-sm shadow-neutral-300  px-4 text-sm py-1 text-gray-600 font-medium rounded-3xl'>SCSS</button>
 
           </div>
-          <button className='mt-5'>
-            <i className="fa-solid fa-arrow-up-right-from-square  text-gray-600 "></i>
-          </button>
+       <div className='mt-7'>
+             <a
+            href="https://mypat.in/" target='_blank'
+            className="px-5 py-2 rounded-md  text-white
+            bg-gradient-to-r from-[#008bff] to-indigo-600
+            hover:opacity-90 transition"
+          >
+            Live Demo
+          </a>
+        </div>
+
         </div>
       </div>
 

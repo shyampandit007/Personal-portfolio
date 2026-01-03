@@ -18,8 +18,24 @@ function Navbar() {
     document.body.removeChild(link);
   };
 
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 50);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+
+
   return (
-    <div className='w-full py-5 dark:bg-primary-dark'>
+    <div className={`fixed top-0 left-0 py-3 md:py-5 w-full z-50 transition-all duration-300
+        ${scrolled
+        ? "bg-white dark:bg-gray-900 shadow-md"
+        : "bg-transparent"}
+      `}>
       <div className='max-w-7xl mx-auto flex justify-between md:p-0 px-3.75'>
 
         <div class="font-mono text-3xl font-semibold text-gray-900 dark:text-white">
@@ -42,30 +58,30 @@ function Navbar() {
         >
           <ul className='md:flex flex-col md:flex-row gap-4 justify-end items-center'>
             <li className='pb-4 md:pb-0'>
-              <Link className=' text-gray-200 md:text-gray-800  text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
-         hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500
-         hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="about" smooth={true} duration={500}>
+              <Link className=' text-gray-200 md:text-gray-800 font-medium  text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
+         hover:bg-gradient-to-r hover:from-indigo-600 hover:to-[#008bff]
+         hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="about" offset={-50} smooth={true} activeClass="active-menu" spy={true} duration={500}>
                 About
               </Link>
             </li>
             <li className='pb-4 md:pb-0'>
-              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
-         hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500
-         hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="work" smooth={true} duration={500}>
+              <Link className='text-gray-200 md:text-gray-800 text-xl  font-medium md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
+         hover:bg-gradient-to-r hover:from-indigo-600 hover:to-[#008bff]
+         hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} offset={-50} to="work" smooth={true} activeClass="active-menu" spy={true} duration={500}>
                 Work
               </Link>
             </li>
             <li className='pb-4 md:pb-0'>
-              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
-         hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500
-         hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="testimonials" smooth={true} duration={500}>
+              <Link className='text-gray-200 md:text-gray-800 text-xl  font-medium md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
+         hover:bg-gradient-to-r hover:from-indigo-600 hover:to-[#008bff]
+         hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} offset={-50} to="testimonials" smooth={true} activeClass="active-menu" spy={true} duration={500}>
                 Testimonials
               </Link>
             </li>
             <li className='pb-4 md:pb-0'>
-              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-[16px] dark:text-white cursor-pointer transition-all duration-500
-         hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500
-         hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} to="contact" smooth={true} duration={500}>
+              <Link className='text-gray-200 md:text-gray-800 text-xl md:text-[16px] font-medium dark:text-white cursor-pointer transition-all duration-500
+         hover:bg-gradient-to-r  hover:from-indigo-600 hover:to-[#008bff]
+         hover:bg-clip-text hover:text-transparent hover:bg-[position:100%_50%]' onClick={closeMenu} offset={-50} to="contact" smooth={true} activeClass="active-menu" spy={true} duration={500}>
                 Contact
               </Link>
             </li>

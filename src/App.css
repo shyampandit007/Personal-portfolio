@@ -29,3 +29,9 @@
   60%  { width: 18ch }
   100% { width: 0 }
 }
+
+.active-menu {
+  color: #008bff;
+  border-bottom: 3px solid #008bff;
+  padding-bottom: 5px;
+}

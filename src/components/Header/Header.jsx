@@ -8,7 +8,9 @@ function Header() {
   return (
     <div className='dark:bg-primary-dark'>
       <Navbar />
-      <Hero />
+      <div className='pt-15 md:pt-20'>
+        <Hero />
+      </div>
     </div>
   )
 }

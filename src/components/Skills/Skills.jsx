@@ -15,7 +15,7 @@ function Skills() {
   return (
     <div className='max-w-7xl mx-auto py-15 px-4 md:px-0 px-4 md:px-0 dark:bg-primary-dark'>
       <div className='flex justify-center mb-10 flex-col items-center'>
-        <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[7px]'>Skills</p>
+        <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[5px]'>Skills</p>
         <p className='text-lg py-3 text-gray-600 text-center dark:text-white'>The skills, tools and technologies I am really good at:</p>
       </div>
 

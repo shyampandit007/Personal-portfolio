@@ -6,7 +6,7 @@ function Testimonials() {
     <div className='bg-gray-100 py-15 dark:bg-gray-900' id='testimonials' >
       <div className='max-w-7xl mx-auto   px-4 md:px-0 '>
         <div className='flex justify-center mb-10 flex-col items-center'>
-          <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[7px]'>Testimonials</p>
+          <p className='font-medium dark:text-white text-gray-600 text-lg mb-3 uppercase tracking-[5px]'>Testimonials</p>
           <p className='text-lg py-3 text-gray-600 dark:text-white'>Nice things people have said about me:</p>
         </div>
 
