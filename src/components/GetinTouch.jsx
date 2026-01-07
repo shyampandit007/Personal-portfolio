@@ -16,9 +16,10 @@ function GetinTouch() {
       <p className='text-gray-900 dark:text-white py-2'>You may also find me on these platforms!</p>
 
       <ul className='flex gap-4 my-2'>
-        <li><a href='https://www.linkedin.com/in/shyam-pandit-7ab458b9/' target='_blank'><i className="fa-brands fa-linkedin-in"></i></a></li>
-        <li><a href='https://github.com/shyampandit007' target='_blank'><i class="fa-brands fa-github"></i></a></li>
-        <li><a href='https://www.facebook.com/shyam.pandit.481040' target='_blank' ><i className="fa-brands fa-facebook-f"></i></a></li>
+        <li><a href='https://www.linkedin.com/in/shyam-pandit-7ab458b9/' target='_blank' className='text-[#0A66C2] hover:text-[#004182] transition' ><i className="fa-brands fa-linkedin-in"></i></a></li>
+        <li><a href='https://github.com/shyampandit007' target='_blank' class="text-[#181717] hover:text-[#181717] dark:hover:text-white transition"><i class="fa-brands fa-github"></i></a></li>
+        <li><a href='https://www.facebook.com/shyam.pandit.481040' target='_blank' class="text-[#1877F2]  hover:text-[#1877F2] dark:hover:text-[#1877F2] transition" ><i className="fa-brands fa-facebook-f"></i></a></li>
+
 
       </ul>
     </div>
