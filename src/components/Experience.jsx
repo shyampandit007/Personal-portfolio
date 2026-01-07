@@ -13,7 +13,7 @@ function Experience() {
         <div className="flex flex-col mb-5 md:flex-row md:mx-50 md:mb-8 gap-5 md:gap-15 p-5 shadow-md rounded-md bg-gray-50 dark:bg-gray-800 dark:text-white">
 
           <div className="flex-1">
-            <div className=' text-grey-900 text-2xl md:text-3xl font-medium mb-3'>Edfora InfoTech Pvt. Ltd.</div>
+            <div className=' text-grey-900  text-[20px]  md:text-3xl font-medium mb-3'>Edfora InfoTech Pvt. Ltd.</div>
             <h3 className='md:text-2xl text-lg dark:text-gray-300 font-medium text-gray-600 pb-3'>Senior UI Developer</h3>
 
             <ul className="list-disc pl-5 space-y-2 text-gray-700 dark:text-white">
@@ -34,7 +34,7 @@ function Experience() {
 
 
           <div className="flex-1">
-            <div className=' text-grey-900 text-2xl md:text-3xl font-medium mb-3'>VertexPlus Technologies Ltd.</div>
+            <div className=' text-grey-900 text-[20px] md:text-3xl font-medium mb-3'>VertexPlus Technologies Ltd.</div>
             <h3 className='md:text-2xl text-lg dark:text-gray-300 font-medium text-gray-600 pb-3'>UI Developer / Web Designer</h3>
             <ul className="list-disc pl-5 space-y-2 text-gray-700 dark:text-white">
               <li className="leading-relaxed">Designed and developed responsive websites using HTML, CSS, JavaScript, and Bootstrap</li>

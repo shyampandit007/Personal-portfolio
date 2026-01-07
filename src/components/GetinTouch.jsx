@@ -10,8 +10,8 @@ function GetinTouch() {
         </div>
       </div>
 
-      <p className='font-bold text-2xl text-gray-900 dark:text-white'>shyampandit1992@gmail.com</p>
-      <p className='font-bold text-2xl text-gray-900 dark:text-white'>+91 7891139812</p>
+      <p className='font-bold text-lg md:text-2xl text-gray-900 dark:text-white'>shyampandit1992@gmail.com</p>
+      <p className='font-bold text-lg md:text-2xl text-gray-900 dark:text-white'>+91 7891139812</p>
 
       <p className='text-gray-900 dark:text-white py-2'>You may also find me on these platforms!</p>
 

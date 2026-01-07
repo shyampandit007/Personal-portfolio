@@ -1,10 +1,10 @@
 import React, { useEffect } from 'react'
 import { useState } from "react";
 import { Link, Element } from "react-scroll";
-import DarkModeToggle from '../../DarkModeToggle';
-import resume from '../../assets/img/shyam_pandit_2026.pdf'
-import lightLogo from '../../assets/img/SP-LOGO.png'
-import darkLogo from '../../assets/img/SP-LOGO-2.png'
+import DarkModeToggle from '../DarkModeToggle';
+import resume from '../assets/img/shyam_pandit_2026.pdf'
+import lightLogo from '../assets/img/SP-LOGO.png'
+import darkLogo from '../assets/img/SP-LOGO-2.png'
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);

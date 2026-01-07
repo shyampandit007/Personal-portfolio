@@ -1,9 +1,9 @@
 import React from 'react'
 import AOS from "aos";
 import 'aos/dist/aos.css';
-import glorifire from '../../assets/img/glorifire.png'
-import stackholder from '../../assets/img/stackholder.png'
-import mypat from '../../assets/img/mypat.png'
+import glorifire from '../assets/img/glorifire.png'
+import stackholder from '../assets/img/stackholder.png'
+import mypat from '../assets/img/mypat.png'
 function Work() {
   return (
     <div className='max-w-7xl mx-auto py-15  px-4 md:px-0 ' id='work' >
@@ -21,7 +21,7 @@ function Work() {
         </div>
         <div>
 
-          <h3 className='text-2xl mb-3 font-bold text-gray-900 dark:text-white'>Glorifire — Online Learning & Assessment Platform</h3>
+          <h3 className='md:text-2xl text-[20px] mb-3 font-bold text-gray-900 dark:text-white'>Glorifire — Online Learning & Assessment Platform</h3>
           <p className='mb-4 text-gray-600 dark:text-white text-base'>
             Glorifire is India’s leading online learning and assessment platform designed to help students prepare
             for major competitive exams like JEE Main, JEE Advanced, BITSAT, NTSE, and KVPY. It offers a real-exam-like
@@ -59,7 +59,7 @@ function Work() {
         </div>
         <div className='order-1'>
 
-          <h3 className='text-2xl mb-3 font-bold text-gray-900 dark:text-white'>Glorifire Stakeholder – Teacher Dashboard</h3>
+          <h3 className='md:text-2xl text-[20px] mb-3 font-bold text-gray-900 dark:text-white'>Glorifire Stakeholder – Teacher Dashboard</h3>
           <p className='mb-4 text-gray-600 text-base dark:text-white'>
             Stakeholder by Glorifire is an AI-driven educational platform/portal aimed at supporting educators and academic stakeholders
             as part of the broader Glorifire learning ecosystem. It functions as a learning management and engagement system designed to
@@ -98,7 +98,7 @@ function Work() {
         </div>
         <div>
 
-          <h3 className='text-2xl mb-3 font-bold text-gray-900 dark:text-white'>myPAT – Online Learning Platform</h3>
+          <h3 className='md:text-2xl text-[20px] mb-3 font-bold text-gray-900 dark:text-white'>myPAT – Online Learning Platform</h3>
           <p className='mb-4 text-gray-600 text-base dark:text-white'>
             myPAT is India’s largest online learning and assessment platform designed mainly for students preparing for school
             exams and competitive tests such as JEE Main, JEE Advanced, BITSAT, KVPY, and NTSE. It offers personalized learning paths,

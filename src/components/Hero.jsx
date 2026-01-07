@@ -1,5 +1,5 @@
 import React from 'react'
-import shyampandit from '../../assets/img/profileImg.png'
+import shyampandit from '../assets/img/profileImg.png'
 
 function Hero() {
 
@@ -9,7 +9,7 @@ function Hero() {
 
         <div className='order-2 md:order-1'>
           <h2 className=" text-lg md:text-2xl  font-medium text-gray-900 dark:text-white pb-2">Hi, I’m Shyam Pandit</h2>
-          <h1 class=" text-1xl md:text-3xl typing  text-gray-900 dark:text-white  font-bold">React UI Developer</h1>
+          <h1 class=" text-2xl md:text-3xl typing  text-gray-900 dark:text-white  font-bold">React UI Developer</h1>
           <p className="my-4 text-gray-600 dark:text-white ">
             Senior UI Developer with 6+ years of experience specializing in UI development only using Angular (UI layer) and React.js.
             Expert in building responsive, pixel-perfect, and performance-optimized user interfaces using modern HTML, CSS, and JavaScript frameworks.

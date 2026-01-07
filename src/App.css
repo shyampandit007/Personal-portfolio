@@ -14,7 +14,6 @@
 
 .typing {
   font-family: monospace;
-  font-size: 32px;
   white-space: nowrap;
   overflow: hidden;
   width: 0;

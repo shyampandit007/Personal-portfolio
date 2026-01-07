@@ -1,5 +1,5 @@
 import React from 'react'
-import avatar from '../../assets/img/icon-avatar.svg'
+import avatar from '../assets/img/icon-avatar.svg'
 
 function Testimonials() {
   return (

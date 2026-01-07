@@ -1,13 +1,13 @@
 
 import './App.css'
-import Header from './components/Header/Header'
-import About from './components/About/About'
-import Skills from './components/Skills/Skills'
-import Experience from './components/Experience/Experience'
-import Work from './components/Work/Work'
-import Testimonials from './components/Testimonials/Testimonials'
-import Footer from './components/Footer/Footer'
-import GetinTouch from './components/GetinTouch/GetinTouch'
+import Header from './components/Header'
+import About from './components/About'
+import Skills from './components/Skills'
+import Experience from './components/Experience'
+import Work from './components/Work'
+import Testimonials from './components/Testimonials'
+import Footer from './components/Footer'
+import GetinTouch from './components/GetinTouch'
 import ScrollToTop from './ScrollToTop'
 
 function App() {

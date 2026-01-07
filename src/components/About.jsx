@@ -1,5 +1,5 @@
 import React from 'react'
-import shyampandit from '../../assets/img/larg-img.jpg'
+import shyampandit from '../assets/img/full-img-2.png'
 
 function About() {
   return (
